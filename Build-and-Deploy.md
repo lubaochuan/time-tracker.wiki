@@ -8,3 +8,4 @@ exp build:ios
 ```
 # Deploy
 https://developer.apple.com/support/itunes-connect/
+sign in to iTunes connect https://itunesconnect.apple.com/login with your developer Apple ID.
