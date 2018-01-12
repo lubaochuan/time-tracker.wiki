@@ -6,6 +6,19 @@ npm install -g exp
 exp start
 exp build:ios
 ```
+
+# Test on iPhone simulator
+```
+exp build:ios -t simulator
+xcrun simctl install booted Time_Tracker.app/
+xcrun simctl launch booted Time_Tracker.app/
+```
+## take and save screenshots
+https://stackoverflow.com/questions/7092613/take-screenshots-in-the-ios-simulator
+
 # Deploy
 https://developer.apple.com/support/itunes-connect/
+
 sign in to iTunes connect https://itunesconnect.apple.com/login with your developer Apple ID.
+
+https://developer.apple.com/account/
