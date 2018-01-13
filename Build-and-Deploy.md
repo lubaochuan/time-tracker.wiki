@@ -22,3 +22,6 @@ https://developer.apple.com/support/itunes-connect/
 sign in to iTunes connect https://itunesconnect.apple.com/login with your developer Apple ID.
 
 https://developer.apple.com/account/
+
+# Customizable icons
+https://icons8.com/
