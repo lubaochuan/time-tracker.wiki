@@ -23,5 +23,8 @@ sign in to iTunes connect https://itunesconnect.apple.com/login with your develo
 
 https://developer.apple.com/account/
 
+## Advertising Identifier (IDFA)
+https://forums.expo.io/t/how-to-build-for-ios-apple-store-account/3233/6
+
 # Customizable icons
 https://icons8.com/
