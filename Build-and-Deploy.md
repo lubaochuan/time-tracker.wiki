@@ -26,9 +26,9 @@ https://developer.apple.com/account/
 # Update
 https://docs.expo.io/versions/v18.0.0/guides/building-standalone-apps.html#7-update-your-app
 
-When updating the app, one must "publish" before "build"
+When updating the app, one must "publish" before "build" https://forums.expo.io/t/android-version-code-not-updating/6546
 
-https://forums.expo.io/t/android-version-code-not-updating/6546
+apk versionCode https://docs.expo.io/versions/latest/guides/configuration.html#versionCode
 
 ## Advertising Identifier (IDFA)
 https://forums.expo.io/t/how-to-build-for-ios-apple-store-account/3233/6
