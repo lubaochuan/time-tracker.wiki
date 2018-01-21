@@ -23,7 +23,11 @@ sign in to iTunes connect https://itunesconnect.apple.com/login with your develo
 
 https://developer.apple.com/account/
 
+# Update
+https://docs.expo.io/versions/v18.0.0/guides/building-standalone-apps.html#7-update-your-app
+
 When updating the app, one must "publish" before "build"
+
 https://forums.expo.io/t/android-version-code-not-updating/6546
 
 ## Advertising Identifier (IDFA)
