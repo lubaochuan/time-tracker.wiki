@@ -1,12 +1,12 @@
 story 1: as a mom I want to be able to
 * add a student (name)
 * edit a student
-* delete a student **> delete all records and subjects belong to the student
+* delete a student --> delete all records and subjects belong to the student
 
 story 2: as a mom I want to be able to
 * add a subject (name, core) for a student
 * edit a subject
-* delete a subject **> delete just the subject and keep all records
+* delete a subject --> delete just the subject and keep all records
 
 story 3: as a mom I want to be able to
 * add a record by picking a student and a subject
