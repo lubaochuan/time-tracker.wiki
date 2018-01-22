@@ -33,14 +33,14 @@ shape of data
     {name: 'Esther Lu',
      subjects: [{name: 'Math', core:true}, {name:'History', core:false}],
      records: [
-       {subject: 'Math', date: '2017*12*10', duration: 60, note: ''},
-       {subject: 'History', date: '2017*12*10', duration: 120, note: 'good'}
+       {subject: 'Math', date: '2017-12-10', duration: 60, note: ''},
+       {subject: 'History', date: '2017-12-10', duration: 120, note: 'good'}
      ]},
     {name: 'Anna Lu',
      subjects: [{name: 'Math', core:true}, {name:'History', core:false}],
      records: [
-       {subject: 'Math', date: '2017*12*10', duration: 60, note: ''},
-       {subject: 'History', date: '2017*12*10', duration: 120, note: 'good'}
+       {subject: 'Math', date: '2017-12-10', duration: 60, note: ''},
+       {subject: 'History', date: '2017-12-10', duration: 120, note: 'good'}
     ]},
   ],
 }
