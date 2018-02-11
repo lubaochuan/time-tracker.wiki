@@ -24,6 +24,8 @@ https://docs.expo.io/versions/latest/guides/using-firebase.html
 * https://github.com/xgfe/react-native-datepicker
 * form picker https://streetsmartdev.com/creating-form-select-component-in-react-native/
 * todo app with hour picker https://github.com/unbug/TodoRN
+* integrate native-base (dropdown select and checkbox) with redux-form discussion https://github.com/GeekyAnts/NativeBase/issues/349
+* code example https://gist.github.com/maotora/10c705234143467dce4713b5d491fd4a
 
 ## moment
 * moment https://www.webpagefx.com/blog/web-design/javascript-dates-moment-js/
