@@ -25,7 +25,7 @@ xcrun simctl launch booted Time_Tracker.app/
 ## take and save screenshots
 https://stackoverflow.com/questions/7092613/take-screenshots-in-the-ios-simulator
 
-# Deploy
+# Apple Deploy
 https://developer.apple.com/support/itunes-connect/
 
 sign in to iTunes connect https://itunesconnect.apple.com/login with your developer Apple ID.
@@ -48,6 +48,9 @@ You’ll want to check the following three boxes:
 * “Attribute an action taken within this app to a previously served advertisement”
 * “I, YOUR_NAME, confirm that this app, and any third party…”
 Note, you should not check the box labeled “Serve advertisements within the app” unless you are actually going to display ads.
+
+# Android Deploy
+https://developer.android.com/distribute/console/
 
 # Icons
 Create customizable icons https://icons8.com/
