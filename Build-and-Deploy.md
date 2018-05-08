@@ -1,10 +1,19 @@
 # Build
-https://docs.expo.io/versions/latest/guides/building-standalone-apps.html
+source: https://docs.expo.io/versions/latest/distribution/building-standalone-apps
+
+Configure app.json with
+* name
+* icon.png
+* splash.png
+* SDK version
+* ios or Android version
+
 ```
 exp login
 npm install -g exp
 exp start
 exp build:ios
+exp build:android
 ```
 
 # Test on iPhone simulator
