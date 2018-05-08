@@ -35,9 +35,9 @@ https://forums.expo.io/t/how-to-build-for-ios-apple-store-account/3233/6
 
 You’ll want to check the following three boxes:
 
-“Attribute this app installation to a previously served advertisement”
-“Attribute an action taken within this app to a previously served advertisement”
-“I, YOUR_NAME, confirm that this app, and any third party…”
+* “Attribute this app installation to a previously served advertisement”
+* “Attribute an action taken within this app to a previously served advertisement”
+* “I, YOUR_NAME, confirm that this app, and any third party…”
 Note, you should not check the box labeled “Serve advertisements within the app” unless you are actually going to display ads.
 
 # Icons
