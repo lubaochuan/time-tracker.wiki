@@ -52,6 +52,9 @@ Note, you should not check the box labeled “Serve advertisements within the ap
 # Android Deploy
 https://developer.android.com/distribute/console/
 
+# Google map
+https://medium.com/nycdev/create-a-react-native-app-with-google-map-using-expo-io-68041252023d
+
 # Icons
 Create customizable icons https://icons8.com/
 
