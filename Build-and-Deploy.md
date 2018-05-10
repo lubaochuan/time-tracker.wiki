@@ -54,6 +54,8 @@ https://developer.android.com/distribute/console/
 
 # Google map
 https://medium.com/nycdev/create-a-react-native-app-with-google-map-using-expo-io-68041252023d
+https://developers.google.com/maps/documentation/android-sdk/signup
+
 
 # Icons
 Create customizable icons https://icons8.com/
